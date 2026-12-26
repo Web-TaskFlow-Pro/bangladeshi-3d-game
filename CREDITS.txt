@@ -1,0 +1,51 @@
+CREDITS - Bazaar Auto
+
+Only CC0 and MIT files are bundled. No real brands; all shop names are invented.
+Hindi text is drawn with fonts already installed on your computer (no font files bundled).
+
+PEOPLE, COW, WALK / IDLE / TALK / SIT ANIMATIONS - MIT
+Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft
+https://github.com/microsoft/Microsoft-Rocketbox
+Avatars: Male_Adult_01, 02, 05, 08, 11; Female_Adult_01, 04, 07, 12; animal Cow_Brown_01.
+Changes: textures resized to JPG/PNG, meshes converted to GLB, animations resampled.
+
+WALL, ROAD, PAVEMENT, WOOD TEXTURES AND PROPS - CC0 (Poly Haven, https://polyhaven.com/license)
+Taken from the npm package fitout-assets 1.2.0, which repacks Poly Haven files at low resolution.
+  plaster: clay_plaster, white_plaster_02   brick: large_red_bricks, whitewashed_brick
+  concrete wall: concrete_slab_wall   road: smooth_concrete_floor (darkened)
+  pavement: interior_tiles   wood: grey_oak_veneer_01
+  brass_vase_01, potted_plant_02, metal_stool_03, planter_box_02
+
+SKY LIGHTING - CC0
+"sunset" HDRI from the npm package @pmndrs/assets 1.7.0 (CC0-1.0 package of Poly Haven environments).
+
+TREES - MIT
+ez-tree 1.1.0, Copyright (c) 2024 Daniel Greenheck, https://github.com/dgreenheck/ez-tree
+(tree generator and leaf textures). Oak bark texture: Poly Haven bark_brown_02 (CC0), shipped inside ez-tree.
+
+CODE LIBRARIES - MIT
+three.js, Copyright (c) 2010-2026 three.js authors, https://threejs.org
+meshoptimizer decoder, Copyright (c) 2016-2026 Arseny Kapoulkine
+
+Made for this game (no outside files): auto rickshaw, taxi, bus, scooters, handcarts, buildings,
+stalls, shop boards, wires, pigeons, sky, sounds.
+
+MIT LICENSE (applies to the MIT items above, each with its own copyright line)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
